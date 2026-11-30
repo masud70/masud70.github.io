@@ -1,29 +1,53 @@
 {
-  "format": { "section": "news", "label": "News", "title": "Recent News", "type": "array", "limit": 6 },
-  "data": [
-    {
-        "date": "2026-09", "display": "Sep 2026", "highlight": true,
-        "text": "Elected as <strong>Vice President Media</strong> of the <strong>Graduate Computer Science Society (GCSS)</strong> at the University of Manitoba."
+    "format": {
+        "section": "news",
+        "label": "News",
+        "title": "Recent News",
+        "type": "array",
+        "limit": 10
     },
-    {
-      "date": "2025-12", "display": "Dec 2025", "highlight": true,
-      "text": "Paper <strong>“How Do Agentic AI Systems Deal With Software Energy Concerns?”</strong> accepted at <strong>MSR 2026</strong> (Challenge Track)."
-    },
-    {
-      "date": "2025-11", "display": "Nov 2025",
-      "text": "Placed <strong>2nd</strong> (team) at the <em>Safe Food For Canada</em> hackathon, hosted by the University of Manitoba and the University of Guelph."
-    },
-    {
-      "date": "2025-10", "display": "Oct 2025",
-      "text": "Ranked <strong>102nd in Canada</strong> at <strong>IEEE Xtreme 19.0</strong>."
-    },
-    {
-      "date": "2025-09", "display": "Sep 2025",
-      "text": "Began the <strong>M.Sc. in Computer Science</strong> at the University of Manitoba, joining the <strong>SQM Research Lab</strong> under Dr. Shaiful Chowdhury."
-    },
-    {
-      "date": "2025-01", "display": "Jan 2025",
-      "text": "Joined <strong>East Delta University</strong> as a <strong>Lecturer</strong> in the Department of Computer Science and Engineering."
-    }
-  ]
+    "data": [
+        {
+            "date": "2026-11",
+            "display": "Nov 2026",
+            "text": "Submitted my first-authored research paper on energy–quality trade-offs in image generation models to <strong>GREENS 2027</strong>."
+        },
+        {
+            "date": "2026-10",
+            "display": "Oct 2026",
+            "text": "Joined the <strong>Finance Committee</strong> of the University of Manitoba Graduate and Postdoctoral Society (UMGPS) as a volunteer member."
+        },
+        {
+            "date": "2026-09",
+            "display": "Sep 2026",
+            "highlight": true,
+            "text": "Elected as <strong>Vice President Media</strong> of the <strong>Graduate Computer Science Society (GCSS)</strong> at the University of Manitoba."
+        },
+        {
+            "date": "2025-12",
+            "display": "Dec 2025",
+            "highlight": true,
+            "text": "Our paper on software energy concerns in agentic AI systems was published at <a href=\"https://doi.org/10.1145/3793302.3793594\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>MSR 2026</strong></a>."
+        },
+        {
+            "date": "2025-11",
+            "display": "Nov 2025",
+            "text": "Placed <strong>2nd</strong> (team) at the <em>Safe Food For Canada</em> hackathon, hosted by the University of Manitoba and the University of Guelph."
+        },
+        {
+            "date": "2025-10",
+            "display": "Oct 2025",
+            "text": "Ranked <strong>102nd in Canada</strong> at <strong>IEEE Xtreme 19.0</strong>."
+        },
+        {
+            "date": "2025-09",
+            "display": "Sep 2025",
+            "text": "Began the <strong>M.Sc. in Computer Science</strong> at the University of Manitoba, joining the <strong>SQM Research Lab</strong> under Dr. Shaiful Chowdhury."
+        },
+        {
+            "date": "2025-01",
+            "display": "Jan 2025",
+            "text": "Joined <strong>East Delta University</strong> as a <strong>Lecturer</strong> in the Department of Computer Science and Engineering."
+        }
+    ]
 }
