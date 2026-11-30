@@ -1,0 +1,36 @@
+{
+  "format": {
+    "section": "service",
+    "label": "Problem Settings",
+    "title": "Problem Settings",
+    "type": "object"
+  },
+  "data": {
+    "groups": [
+      {
+        "items": [
+          {
+            "role": "Problem Setter",
+            "org": "Intra-Department Database Programming Contest",
+            "orgDetail": "Dept. of Computer Science & Engineering, University of Chittagong",
+            "period": "Aug 2023",
+            "points": [
+              "Authored the problem set, schemas, test data, and grading criteria."
+            ]
+          },
+          {
+            "role": "Problem Setter",
+            "org": "Programming Contest 7",
+            "orgDetail": "CSE-ian of BD community, hosted on Toph",
+            "period": "Aug 2019",
+            "url": "https://toph.co/c/cse-ian-bd-7",
+            "points": [
+              "Set algorithmic problems, wrote reference solutions, and validated test cases.",
+              "Contest archive: <a href=\"https://toph.co/c/cse-ian-bd-7\">toph.co/c/cse-ian-bd-7</a>."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

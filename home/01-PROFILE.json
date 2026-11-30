@@ -13,7 +13,6 @@
         "affiliationUrl": "https://umanitoba.ca/",
         "location": "Winnipeg, Manitoba, Canada",
         "email": "mazumdmm@myumanitoba.ca",
-        "phone": "+1 431-458-8900",
         "photo": "assets/masud.jpg",
         "cv": "assets/MasudCV.pdf",
         "links": {
@@ -22,7 +21,7 @@
             "scholar": "",
             "orcid": ""
         },
-        "intro": "<p>I am an MSc. student in Computer Science, supervised by <strong>Dr. Shaiful Chowdhury</strong> in the <a href=\"https://shaifulc.github.io/SQMResearchLab/SQMResearchLab.html\"><strong>SQM Research Lab</strong></a>.</p><p>My work sits at the meeting point of <strong>software quality</strong> and <strong>machine learning</strong> — using models to understand and improve the code we ship, and asking what changes when part of the author is a machine. My thesis focuses on software vulnerability.</p><p>I am looking for PhD opportunities in software engineering and applied machine learning.</p>",
+        "intro": "<p>I am an M.Sc. student in Computer Science at the <a href=\"https://umanitoba.ca/\" target=\"_blank\" rel=\"noopener noreferrer\">University of Manitoba</a>, working under the supervision of <a href=\"https://shaifulc.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Dr. Shaiful Chowdhury</a> in the <a href=\"https://shaifulc.github.io/SQMResearchLab/SQMResearchLab.html\" target=\"_blank\" rel=\"noopener noreferrer\">Software Quality and Maintenance (SQM) Research Lab</a>.</p><p>My research interests lie in <strong>software engineering and machine learning</strong>, particularly software quality, energy efficiency, and security. I am currently investigating energy-efficient software and machine learning systems.</p>",
         "seeking": "Aspiring PhD student"
     }
 }

@@ -1,0 +1,31 @@
+
+{
+    "format": {
+        "section": "awards",
+        "label": "Awards & Scholarships",
+        "title": "Awards and Scholarships",
+        "type": "array"
+    },
+    "data": [
+        {
+            "title": "Fellowship for Education Purposes",
+            "org": "University of Manitoba",
+            "year": "2025"
+        },
+        {
+            "title": "International Graduate Student Entrance Scholarship (IGSES)",
+            "org": "University of Manitoba",
+            "year": "2025"
+        },
+        {
+            "title": "Higher Secondary Certificate (HSC) Merit Scholarship",
+            "org": "Education Board, Bangladesh",
+            "year": "2018"
+        },
+        {
+            "title": "Junior School Certificate (JSC) Merit Scholarship",
+            "org": "Education Board, Bangladesh",
+            "year": "2013"
+        }
+    ]
+}

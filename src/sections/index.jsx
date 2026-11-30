@@ -17,6 +17,7 @@ import {
     Database,
     Wrench,
     Cpu,
+    FlaskConical,
 } from "lucide-react";
 import ProjectModal from "../components/ProjectModal.jsx";
 import { techIcon } from "../lib/techIcons.jsx";
@@ -70,9 +71,10 @@ function Card({ children, className = "", ...rest }) {
 
 /** Icon for a skills category, matched on a keyword in its name. */
 const SKILL_ICONS = [
+    [/research/i, FlaskConical],
     [/\bai\b|ml|machine|learning/i, Brain],
     [/language|programming/i, Code2],
-    [/web|mobile|frontend|frameworks?/i, Globe],
+    [/software|web|mobile|frontend|frameworks?/i, Globe],
     [/database|data\b|storage/i, Database],
     [/tool|workflow|devops/i, Wrench],
 ];
@@ -341,7 +343,12 @@ function Publications({ data, format }) {
                                         p.links.map((l, j) => (
                                             <a
                                                 key={j}
-                                                href={l.url.startsWith("http://") ? l.url : "http://" + l.url}
+                                                // href={l.url.startsWith("http://") ? l.url : "http://" + l.url}
+                                                href={
+                                                    /^https?:\/\//i.test(l.url)
+                                                        ? l.url
+                                                        : `https://${l.url}`
+                                                }
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 className="inline-flex items-center gap-1 text-sm font-medium text-accent hover:bg-accent/20 px-2 rounded border border-accent/30"
@@ -606,7 +613,7 @@ function Achievements({ data, format }) {
     const items = Array.isArray(data) ? data : [];
     return (
         <Section
-            id="achievements"
+            id={format?.section || "achievements"}
             title={format?.title || "Awards & Achievements"}
         >
             <div className="space-y-5">
@@ -858,6 +865,7 @@ export const SECTION_COMPONENTS = {
     publications: Publications,
     education: Education,
     experience: Experience,
+    awards: Achievements,
     service: Experience,
     projects: Projects,
     achievements: Achievements,

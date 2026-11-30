@@ -1,0 +1,82 @@
+{
+    "format": {
+        "section": "skills",
+        "label": "Skills",
+        "title": "Technical Skills & Certifications",
+        "type": "object"
+    },
+    "data": {
+        "groups": [
+            {
+                "category": "Programming",
+                "items": [
+                    "Python",
+                    "Java",
+                    "C",
+                    "C++",
+                    "Rust",
+                    "JavaScript",
+                    "TypeScript",
+                    "PHP"
+                ]
+            },
+            {
+                "category": "AI / ML",
+                "items": [
+                    "PyTorch",
+                    "TensorFlow",
+                    "Large Language Models (LLMs)",
+                    "LangGraph",
+                    "LangChain",
+                    "Model Context Protocol (MCP)",
+                    "Retrieval-Augmented Generation (RAG)"
+                ]
+            },
+            {
+                "category": "Research Methods",
+                "items": [
+                    "Empirical software engineering",
+                    "Controlled experiments",
+                    "Thematic analysis",
+                    "Data mining",
+                    "Qualitative and quantitative analysis",
+                    "Software energy measurement"
+                ]
+            },
+            {
+                "category": "Software Development",
+                "items": [
+                    "React",
+                    "Next.js",
+                    "Node.js",
+                    "Express.js",
+                    "Electron.js",
+                    "Flutter",
+                    "React Native",
+                    "HTML",
+                    "CSS"
+                ]
+            },
+            {
+                "category": "Databases",
+                "items": ["PostgreSQL", "MySQL", "SQLite", "MongoDB"]
+            },
+            {
+                "category": "Tools",
+                "items": ["Git", "GitHub", "LaTeX", "Linux"]
+            }
+        ],
+        "certifications": [
+            {
+                "title": "Reinforcement Learning Specialization",
+                "issuer": "University of Alberta via Coursera — Prof. Adam White & Prof. Martha White",
+                "date": "In Progress"
+            },
+            {
+                "title": "Fundamental Information Technology Engineer Examination",
+                "issuer": "Bangladesh IT-Engineers Examination Center, Bangladesh Computer Council — ranked 7th nationwide",
+                "date": "April 2023"
+            }
+        ]
+    }
+}

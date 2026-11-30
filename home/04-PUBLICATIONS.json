@@ -4,50 +4,35 @@
         "label": "Publications",
         "title": "Publications",
         "type": "array",
-        "note": "<strong>Bold</strong> indicates my name in the author list."
+        "note": "<strong>Bold</strong> indicates my name in the author list. Details of two additional manuscripts under double-anonymous review are temporarily withheld."
     },
     "data": [
+        {
+            "group": "Published Papers",
+            "title": "How Do Agentic AI Systems Deal With Software Energy Concerns? A Pull Request-Based Study",
+            "authors": "Tanjum Motin Mitul, <strong>Md. Masud Mazumder</strong>, Md Nahidul Islam Opu, Shaiful Chowdhury",
+            "venue": "Proceedings of the 23rd International Conference on Mining Software Repositories (MSR), Mining Challenge Track",
+            "year": "2026",
+            "status": "Published",
+            "note": "Equal contribution with the first author. Pages 883–887. Oral and poster presentations by a co-author.",
+            "summary": "Analyzed 216 energy-related pull requests by AI coding agents, identifying five categories of energy concerns and 21 optimization techniques, and examining pull request acceptance patterns.",
+            "url": "https://doi.org/10.1145/3793302.3793594",
+            "links": [
+                {
+                    "url": "https://doi.org/10.1145/3793302.3793594",
+                    "label": "Paper link"
+                }
+            ]
+        },
         {
             "group": "Under Review",
             "title": "Does One Model Rule Them All? Energy vs. Quality in Image Generation Models",
             "authors": "<strong>Md. Masud Mazumder</strong>, Vahab Khoshdel, Shaiful Chowdhury",
-            "venue": "11th International Workshop on Green and Sustainable Software (GREENS'27)",
-            "year": "2027",
+            "venue": "11th International Workshop on Green and Sustainable Software (GREENS 2027)",
             "status": "Under Review",
-            "summary": "Led a controlled study of energy versus quality in five image generation models (AE, VAE, DCGAN, WGAN-GP and DDPM), showing that the best-quality model is far from the most energy-efficient.",
+            "note": "Submitted in November 2026.",
+            "summary": "Led a controlled study of energy–quality trade-offs in five image generation models (AE, VAE, DCGAN, WGAN-GP, and DDPM), showing that the model with the best image quality is not the most energy-efficient.",
             "links": []
-        },
-        {
-            "group": "Under Review",
-            "title": "Software Engineering Education on YouTube: Content, Community, and Reception",
-            "authors": "<strong>Md. Masud Mazumder</strong>, Eddie Antonio Santos, Shaiful Chowdhury",
-            "status": "Under Review",
-            "summary": "Built taxonomies of SE educational content on YouTube and of learners' feedback, then characterized engagement and analyzed gaps between learner needs and available content.",
-            "links": []
-        },
-        {
-            "group": "Under Review",
-            "title": "Method-Level Bug Prediction: How Far Are We?",
-            "authors": "Md Nahidul Islam Opu, <strong>Md. Masud Mazumder</strong>, Muhammad Asaduzzaman, Shaiful Chowdhury",
-            "status": "Under Review",
-            "summary": "A realistic method-level bug prediction pipeline combining LLM-based label cleaning, code embeddings, and time-sensitive cross-project evaluation — revealing persistent generalization challenges.",
-            "links": []
-        },
-        {
-            "group": "Conference Papers",
-            "title": "How Do Agentic AI Systems Deal With Software Energy Concerns? A Pull Request-Based Study",
-            "authors": "Tanjum Motin Mitul, <strong>Md. Masud Mazumder</strong>, Shaiful Chowdhury",
-            "venue": "23rd International Conference on Mining Software Repositories (MSR), Challenge Track",
-            "year": "2026",
-            "status": "Accepted",
-            "note": "Equal contribution with the first author",
-            "summary": "Thematic analysis of 216 energy-explicit pull requests in LLM-based coding agents, producing a taxonomy of five energy concern categories and 21 optimization techniques, with an analysis of PR acceptance patterns across the AIDev dataset.",
-            "links": [
-                {
-                    "url": "http://dl.acm.org/doi/10.1145/3793302.3793594",
-                    "label": "Paper link"
-                }
-            ]
         }
     ]
 }

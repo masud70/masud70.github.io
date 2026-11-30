@@ -1,0 +1,48 @@
+{
+    "format": {
+        "section": "education",
+        "label": "Education",
+        "title": "Education",
+        "type": "array"
+    },
+    "data": [
+        {
+            "degree": "M.Sc. in Computer Science (Thesis-based)",
+            "institution": "University of Manitoba",
+            "institutionUrl": "https://umanitoba.ca/",
+            "location": "Winnipeg, Canada",
+            "period": "Sep 2025 — Present (Expected: Aug 2027)",
+            "logo": "assets/uofm.jpg",
+            "points": [
+                "Supervisor: <strong>Dr. Shaiful Chowdhury</strong> — Software Quality and Maintenance (SQM) Research Lab.",
+                "Thesis: Software engineering education on YouTube, focusing on educational content and learner engagement.",
+                "Graduate coursework (completed): Deep Generative Modeling — Theory and Application, Software Quality, Human-AI Interaction, and Research Methodologies."
+            ]
+        },
+        {
+            "degree": "B.Sc. in Computer Science & Engineering",
+            "institution": "University of Chittagong",
+            "institutionUrl": "https://cu.ac.bd/",
+            "location": "Chittagong, Bangladesh",
+            "period": "Jan 2019 — Oct 2024",
+            "logo": "assets/bsc_cu.jpg",
+            "points": [
+                "Ranked <strong>2nd out of 82</strong> students.",
+                "Supervisor: <strong>Dr. Abu Nowshed Chy</strong>.",
+                "Thesis: <em>PairSiamNet: Transformer-Enhanced Siamese Network with Pairwise Learning for Semantic Relatedness Estimation</em>, evaluating semantic relatedness between sentence pairs via pairwise contrastive learning."
+            ]
+        },
+        {
+            "degree": "Higher Secondary Certificate (Science)",
+            "institution": "Amrita Lal Dey College",
+            "institutionUrl": "https://aldc.edu.bd/",
+            "location": "Barishal, Bangladesh",
+            "period": "Jul 2016 — Jul 2018",
+            "logo": "assets/aldc.jpg",
+            "points": [
+                "Ranked <strong>166th</strong> in the Barishal Education Board.",
+                "Awarded a board merit scholarship."
+            ]
+        }
+    ]
+}

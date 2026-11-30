@@ -1,0 +1,74 @@
+
+{
+    "format": {
+        "section": "experience",
+        "label": "Experience",
+        "title": "Experience",
+        "type": "object"
+    },
+    "data": {
+        "groups": [
+            {
+                "heading": "Teaching Experience",
+                "items": [
+                    {
+                        "role": "Teaching Assistant",
+                        "org": "COMP 1002 — Introduction to Tools and Techniques in Computer Science",
+                        "orgDetail": "University of Manitoba · Winnipeg, MB, Canada",
+                        "period": "Fall 2026",
+                        "points": [
+                            "Supported undergraduate instruction and student learning.",
+                            "Assessed coursework and provided feedback to students."
+                        ]
+                    },
+                    {
+                        "role": "Teaching Assistant and Marker",
+                        "org": "COMP 1012 — Computer Programming for Scientists & Engineers",
+                        "orgDetail": "University of Manitoba and International College of Manitoba · Winnipeg, MB, Canada",
+                        "period": "Fall 2026",
+                        "points": [
+                            "Assisted students in programming labs and explained programming concepts.",
+                            "Assessed coursework and provided feedback to students."
+                        ]
+                    },
+                    {
+                        "role": "Lecturer",
+                        "org": "East Delta University",
+                        "url": "https://www.eastdelta.edu.bd/",
+                        "orgDetail": "Chittagong, Bangladesh",
+                        "period": "Jan 2025 — Jul 2025",
+                        "points": [
+                            "Taught undergraduate students Fourier Analysis, Laplace Transform, and Differential Equations (MATH 203).",
+                            "Designed coursework, assessments, and grading criteria."
+                        ]
+                    }
+                ]
+            },
+            {
+                "heading": "Academic Service and Leadership",
+                "items": [
+                    {
+                        "role": "Finance Committee Member (Volunteer)",
+                        "org": "University of Manitoba Graduate and Postdoctoral Society (UMGPS)",
+                        "orgDetail": "University of Manitoba · Winnipeg, MB, Canada",
+                        "period": "Oct 2026 — Present",
+                        "points": [
+                            "Contribute to the activities of the Finance Committee as a volunteer member."
+                        ]
+                    },
+                    {
+                        "role": "Vice President of Media",
+                        "org": "Graduate Computer Science Society (GCSS)",
+                        "url": "https://umgcss.org/",
+                        "orgDetail": "University of Manitoba · Winnipeg, MB, Canada",
+                        "period": "Sep 2026 — Present",
+                        "points": [
+                            "Manage the society's website, digital infrastructure, repositories, and communications.",
+                            "Support the organization and promotion of student events and workshops."
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
